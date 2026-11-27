@@ -1,0 +1,13 @@
+# Keys and secrets
+*.pem
+*.key
+.env
+
+# Node
+node_modules/
+package-lock.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
